@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Jwplayer,jwplayer.com,Stripe,Cloud and SaaS,Global,Enterprise Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://jwx.com/legal/subprocessors/
+Sketchapp,sketchapp.com,Stripe,Cloud and SaaS,Global,Enterprise Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://www.sketch.com/subprocessors/
+Redis,redis.com,Stripe,Cloud and SaaS,Global,Enterprise Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://redis.io/legal/subprocessors/
+Donorbox,donorbox.org,Stripe,Payments and Billing,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.donorbox.org/subprocessors
+Elementor,elementor.com,Stripe,Payments and Billing,Global,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://elementor.com/terms/sub-processors-list/
+Twominutereports,twominutereports.com,Stripe,Payments and Billing,Global,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://twominutereports.com/subprocessors
+Time Doctor,timedoctor.com,Stripe,Payments and Billing,Global,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.timedoctor.com/subprocessors
+Vendasta,vendasta.com,Stripe,Payments and Billing,United States,Enterprise Companies,Website Pro,Amazon Web Services,Global Trust Disclosed,listed,https://trust.vendasta.com/subprocessors
+Excalidraw,excalidraw.com,Stripe,Payments and Billing,Global,Enterprise Companies,Vercel,Stripe,Global Trust Disclosed,listed,https://trust.excalidraw.com/subprocessors
+Discovery Education,discoveryeducation.com,Stripe,Payments and Billing,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.discoveryeducation.com/uk/subprocessors/
+WeVideo,wevideo.com,Stripe,Payments and Billing,Global,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.wevideo.com/dpa-list-of-subprocessors
+Blinq,blinq.me,Stripe,Payments and Billing,Global,Enterprise Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://trust.blinq.me/subprocessors
+Serverless,serverless.com,Stripe,Payments and Billing,United States,High Authority Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://trust.serverless.com/subprocessors
+Planner5D,planner5d.com,Stripe,Payments and Billing,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://planner5d.com/pages/subprocessors-list
+Unless,unless.com,Stripe,Payments and Billing,United States,High Authority Companies,Amazon S3,Amazon Web Services,Global Trust Disclosed,listed,https://unless.com/en/legal/customers/sub-processors/
+WOVN.io,wovn.io,Stripe,Payments and Billing,Ireland,High Authority Companies,Cloudflare,Stripe,EU DORA Regulated,listed,https://wovn.io/legal/subprocessors/
+Spond,spond.com,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.spond.com/subprocessors/
+Starburst,starburst.io,Stripe,Payments and Billing,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://docs.starburst.io/security/subprocessors.html
+StudioBinder Inc.,studiobinder.com,Stripe,Payments and Billing,Global,High Authority Companies,Studiobinder,Amazon Web Services,Global Trust Disclosed,listed,https://trust.studiobinder.com/subprocessors
+Bonboarding,bonboarding.com,Stripe,Payments and Billing,European Union,High Authority Companies,Cloudflare,Cloudflare,EU DORA Regulated,listed,https://bonboarding.com/es/legal/subprocessors/
+Sirvoy,sirvoy.com,Stripe,Payments and Billing,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://sirvoy.com/list-of-sub-processors
+Trillian,trillian.im,Stripe,Payments and Billing,Ireland,High Authority Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://trillian.im/legal/subprocessors/
+Ookla®,ookla.com,Stripe,Payments and Billing,Global,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.ookla.com/ookla-subprocessor-list
+Calilio,calilio.com,Stripe,Payments and Billing,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.calilio.com/legal/subprocessors
+Keeper Security,keeper.io,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.keeper.io/subprocessors
+Scoro,scoro.com,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.scoro.com/subprocessor-list/
+Mailmeteor,mailmeteor.com,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://mailmeteor.com/legal/subprocessors
+Auditoria.AI,auditoria.ai,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.auditoria.ai/trust/auditoria-subprocessors/
+Event Technology by ATIV Software,ativsoftware.com,Stripe,Payments and Billing,Global,High Authority Companies,Fwe,Amazon Web Services,Global Trust Disclosed,listed,https://www.ativsoftware.com/legal/subprocessors/
+OfficeRnD,officernd.com,Stripe,Payments and Billing,European Union,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.officernd.com/privacy/sub-processors/
+RouteThis,routethis.com,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.routethis.com/privacy-policy/sub-processors
+Trypencil,trypencil.com,Stripe,Payments and Billing,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://trust.trypencil.com/subprocessors
+WorkAdventure,workadventu.re,Stripe,Payments and Billing,Global,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://workadventu.re/sub-processors/
+eventPower,eventpower.com,Stripe,Payments and Billing,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.eventpower.com/Sub-Processors
+VESSL Cloud,vessl.ai,Stripe,Payments and Billing,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://docs.cloud.vessl.ai/legal/sub-processors
+videosdk.live,videosdk.live,Stripe,Payments and Billing,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.videosdk.live/subprocessors
+beeble.ai,beeble.ai,Stripe,Payments and Billing,United States,High Authority Companies,Framer,Amazon Web Services,Global Trust Disclosed,listed,https://trust.beeble.ai/subprocessors
+Letsongo,letsongo.com,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.letsongo.com/intrivo-subprocessors
+Tactiq,tactiq.io,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://trust.tactiq.io/subprocessors
+Truelist,truelist.io,Stripe,Payments and Billing,United States,High Authority Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://truelist.io/docs/sub-processors
+BoldSign,boldsign.com,Stripe,Payments and Billing,United States,High Authority Companies,Amazon CloudFront,Amazon Web Services,Global Trust Disclosed,listed,https://boldsign.com/subprocessors/
+primerole.com,primerole.com,Stripe,Payments and Billing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.primerole.com/legal/sub-processors
+Trybackstory,trybackstory.com,Stripe,Payments and Billing,European Union,High Authority Companies,Framer,Cloudflare,EU DORA Regulated,listed,https://app.trybackstory.com/legal/subprocessors
+Cloudmersive,cloudmersive.com,Stripe,Payments and Billing,United States,High Authority Companies,Microsoft IIS,Amazon Web Services,Global Trust Disclosed,listed,https://cloudmersive.com/subprocessors
+Yapsody Ticketing,yapsody.com,Stripe,Payments and Billing,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.yapsody.com/ticketing/gdpr/sub-processor/
+Confetti,confetti.events,Stripe,Payments and Billing,European Union,High Authority Companies,Cowboy,Amazon Web Services,EU DORA Regulated,listed,https://confetti.events/sub-processors
+Dock,dock.io,Stripe,Payments and Billing,Global,High Authority Companies,OpenResty,Cloudflare,Global Trust Disclosed,listed,https://www.dock.io/subprocessors
+Parsec,parsec.app,Stripe,Payments and Billing,Global,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://parsec.app/subprocessors
+Pculture,pculture.org,Stripe,Payments and Billing,United States,High Authority Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://www.pculture.org/amara-subprocessor-list
+Tsia,tsia.com,Stripe,Payments and Billing,United States,High Authority Companies,Microsoft IIS,Microsoft Azure,Global Trust Disclosed,listed,https://www.tsia.com/legal/subprocessor-list
